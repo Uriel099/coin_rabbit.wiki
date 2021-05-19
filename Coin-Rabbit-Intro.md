@@ -33,11 +33,10 @@ egresos de forma periódica, que permita gestionar de manera fácil y rápida to
 movimientos personales de ingresos y egresos mostrando la información a través de
 reportes y gráficas.
 Objetivos específicos
-● Desarrollar una aplicación móvil que contenga una base de datos offline para
-que los movimientos se registren en cualquier momento.
-● Diseñar una interfaz gráfica atractiva e intuitiva, sencilla de utilizar para los
-usuarios.
-● Generar reportes de todos los movimientos financieros del usuario en un
-periodo de tiempo determinado.
-● Realizar gráficas para representar de manera visual las estadísticas
-recolectadas del usuario.
+* Desarrollar una aplicación móvil que contenga una base de datos offline para
+* que los movimientos se registren en cualquier momento.
+* Diseñar una interfaz gráfica atractiva e intuitiva, sencilla de utilizar para los
+* usuarios.
+* Generar reportes de todos los movimientos financieros del usuario en un
+* periodo de tiempo determinado.
+* Realizar gráficas para representar de manera visual las estadísticas recolectadas del usuario.
